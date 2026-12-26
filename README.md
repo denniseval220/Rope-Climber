@@ -10,4 +10,5 @@ A small motorized device that climbs a rope on its own power.
 - motor
 - battery
 - board
+- switch
 - CAD software
